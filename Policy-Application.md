@@ -17,4 +17,5 @@ Deploys the contract representing the policy.
 Takes the user to an informational page about their policy (Policy Details)
 Shows the user how to pay their first premium.
 
-### 
+### Rejected state
+TODO  
