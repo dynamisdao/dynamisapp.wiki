@@ -4,9 +4,10 @@ In insurance, the insurance **policy** is a contract (generally a standard form 
 
 ### Entities
 
-- Policy - Insurance contract between Dynamis and policyholder;
-- Premium - Monthly payment by policyholder to Dynamis;
-- Coverage - maximum amount of payout if the circumstances happen.
+- Policy - Insurance contract between *Dynamis* and *Policyholder*;
+- Premium - Monthly payment by *Policyholder* to *Dynamis*;
+- Coverage - The amount of payout if the circumstances happen.
+- Claim - The request to the *Dynamis* asking for a payment based on the terms of the Policy. The *Dynamis* reviews the claim for its validity and then pays out to the *PolicyHolder* once approved.
 
 ### Roles:
 
