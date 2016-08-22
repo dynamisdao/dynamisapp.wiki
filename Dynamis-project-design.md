@@ -11,6 +11,6 @@ In insurance, the insurance **policy** is a contract (generally a standard form 
 
 ### Roles:
 
-- Dynamis: the distributed autonomous organization (DAO);
+- Dynamis: the distributed autonomous organization (DAO), the "insurer";
 - PolicyHolder: the "insured";
 - RiskAssesor: who estimates the risk by providing score that ranges from 0% (impossible) to 100% (guaranteed to happen). 
