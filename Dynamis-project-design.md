@@ -1,7 +1,3 @@
-# Dynamis project design 
-
-**(can be unimplemented yet!)**
-
 ### From Wikipedia
 
 In insurance, the insurance **policy** is a contract (generally a standard form contract) between the insurer and the **policyholder**, which determines the **claims** which the insurer is legally required to pay. In exchange for an initial payment, known as the **premium**, the insurer promises to pay for loss caused by perils covered under the policy language.
