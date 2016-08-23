@@ -1,3 +1,5 @@
+*WARNING: This is for discussion. That is my vision of the flow. Current process flow is different...*
+
 When Policy is in **Under Review** state:
 
 [![risk_assessment_diagram.png](https://s4.postimg.org/itvgwkja5/risk_assessment_diagram.png)](https://postimg.org/image/50747iqop/)
