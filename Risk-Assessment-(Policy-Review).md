@@ -1,17 +1,38 @@
-Under Review process:
+When Policy is in **Under Review** state:
 
-## P2P identity/employment verification
+[![risk_assessment_diagram.png](https://s4.postimg.org/itvgwkja5/risk_assessment_diagram.png)](https://postimg.org/image/50747iqop/)
+
+### Unverified
+
+- As a Peer i want to be able to verify Users's **identity** and **emplyment-claims**.
+- As a User i want to cancel the verification process (if it takes too long or i entered wrong information).
+
+### P2P Verified
+
+- As a RiskAssesor i want to be able to make 2 bets.
+- As a User i want to cancel the verification process (if it takes too long or i entered wrong information).
+
+### Bets are made
+The state is automatically moves to **Approved** or **Rejected**.
+
+### Approved
+This is a final state of 'Risk Assessment'.
+
+### Rejected
+This is a final state of 'Risk Assessment'.
+
+---
+
+P2P identity/employment verification
 
 > "Undefined Functionality: How does an application that has been p2p verified transition into being a policy that can be accepted by the applicant?
 Some user role will probably need to look at a policy application that has been peer reviewed and then make the final "Human" decision on assessing risk and offering the policy".
 
-
-## 1. 
 TODO
 
 Peers (other Users) verify the applicant's **identity** (1 to 5 stars) and **employment-claims** (verify/falsify/can't tell).
 
-## 2. Betting
+### 2. Betting
 TODO
 
 Once a policy has been peer reviewed the RiskAssessor uses their tokens to make 2 bets: 
