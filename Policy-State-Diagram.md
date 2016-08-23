@@ -18,7 +18,7 @@ Internally the **Policy** and the **Policy Application** is one single entity.
 See [Risk Assessment page here](https://github.com/dynamisdao/dynamisapp/wiki/Risk-Assessment-(Policy-Review))
 
 - As a User i want to be able to stop the policy verification process because i entered something wrong.
-- As a User i want to be able to verify other peers **identity** and **emplyment-claims**.
+- As a Peer (other User) i want to be able to verify Users's **identity** and **emplyment-claims**.
 - As a RiskAssesor i want to be able to approve the policy.
 - As a RiskAssesor i want to be able to reject the policy.
 - ? As a RiskAssesor i want to be able to skip the verification of the policy.
