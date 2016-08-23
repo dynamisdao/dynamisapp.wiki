@@ -1,10 +1,12 @@
 When Policy is in **Under Review** state:
 
 ## 1. P2P identity/employment verification
+TODO
 
 Peers (other Users) verify the applicant's **identity** (1 to 5 stars) and **employment-claims** (verify/falsify/can't tell).
 
 ## 2. Betting
+TODO
 
 Once a policy has been peer reviewed the RiskAssessor uses their tokens to make 2 bets: 
  1. Duration of time a claim will not be opened (how long a person will not open a claim (aka stay employed))
