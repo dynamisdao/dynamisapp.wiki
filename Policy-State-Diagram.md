@@ -15,16 +15,19 @@ Internally the **Policy** and the **Policy Application** is one single entity.
 
 ### Under Review (Risk Assessment)
 
+> "Undefined Functionality: How does an application that has been p2p verified transition into being a policy that can be accepted by the applicant?
+Some user role will probably need to look at a policy application that has been peer reviewed and then make the final "Human" decision on assessing risk and offering the policy".
+
 - As a User i want to be able to stop the policy verification process because i entered something wrong.
 - As a RiskAssesor i want to be able to approve the policy.
 - As a RiskAssesor i want to be able to reject the policy.
 - ? As a RiskAssesor i want to be able to skip the verification of the policy.
 
 ### Approved
-> Once an application has been "approved", it can be accepted which does the following:
+> "Once an application has been "approved", it can be accepted which does the following:
 Deploys the contract representing the policy.
 Takes the user to an informational page about their policy (Policy Details)
-Shows the user how to pay their first premium.
+Shows the user how to pay their first premium".
 
 ### Rejected
 
