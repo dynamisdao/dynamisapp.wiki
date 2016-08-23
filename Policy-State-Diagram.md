@@ -1,3 +1,5 @@
+*WARNING: This is for discussion. That is my vision of the flow. Current process flow is different...*
+
 Internally the **Policy** and the **Policy Application** is one single entity.
 
 [![policy_state_diagram.png](https://s13.postimg.org/73ynafe13/policy_state_diagram.png)](https://postimg.org/image/mcoko77pf/)
