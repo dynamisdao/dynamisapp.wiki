@@ -13,7 +13,7 @@ Internally the **Policy** and the **Policy Application** is one single entity.
 ### Submitted 
 
 - As a User i want to be able to go back and edit the policy details in order to fix something.
-- As a User i want to send the policy to RiskAssessors so that they will accept it. 
+- As a User i want to send the policy to RiskAssessors so that they will approve it. 
 
 ### Under Review (Risk Assessment)
 
