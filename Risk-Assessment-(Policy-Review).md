@@ -13,7 +13,7 @@ When Policy is in **Under Review** state:
 - As a User i want to cancel the verification process (if it takes too long or i entered wrong information).
 
 ### Bets are made
-The state is automatically moves to **Approved** or **Rejected**.
+The state transitions automatically to **Approved** or **Rejected** based on what is the calculated values (risk or estimated premium) are.
 
 ### Approved
 This is a final state of 'Risk Assessment'.
