@@ -23,6 +23,8 @@ This is a final state of 'Risk Assessment'.
 
 ---
 
+*The next is TODO:*
+
 P2P identity/employment verification
 
 > "Undefined Functionality: How does an application that has been p2p verified transition into being a policy that can be accepted by the applicant?
