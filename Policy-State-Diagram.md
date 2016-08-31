@@ -2,7 +2,7 @@
 
 Internally the **Policy** and the **Policy Application** is one single entity.
 
-[![policy_states.png](https://s10.postimg.org/bzxlj5wdl/policy_states.png)](https://postimg.org/image/vujn5abl1/)
+[![policy_states.png](https://s10.postimg.org/ifyfja2ex/policy_states.png)](https://postimg.org/image/hdo90qjlh/)
 
 ### Initial
 
@@ -10,15 +10,9 @@ Internally the **Policy** and the **Policy Application** is one single entity.
 - As a User i want to be able to delete the policy. 
 - As a User i want to be able to submit the policy.
 
-### Submitted 
-
-- As a User i want to be able to go back and edit the policy details in order to fix something.
-- As a User i want to send the policy to RiskAssessors so that they will approve it. 
-
 ### Under Review (Risk Assessment)
 
 See [Risk Assessment page here](https://github.com/dynamisdao/dynamisapp/wiki/Risk-Assessment-(Policy-Review))
-
 
 ### Approved
 > "Once an application has been "approved", it can be accepted which does the following:
