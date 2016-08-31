@@ -2,7 +2,7 @@
 
 Internally the **Policy** and the **Policy Application** is one single entity.
 
-[![policy_state_diagram.png](https://s13.postimg.org/73ynafe13/policy_state_diagram.png)](https://postimg.org/image/mcoko77pf/)
+[![policy_states.png](https://s10.postimg.org/bzxlj5wdl/policy_states.png)](https://postimg.org/image/vujn5abl1/)
 
 ### Initial
 
@@ -19,11 +19,6 @@ Internally the **Policy** and the **Policy Application** is one single entity.
 
 See [Risk Assessment page here](https://github.com/dynamisdao/dynamisapp/wiki/Risk-Assessment-(Policy-Review))
 
-- As a User i want to be able to stop the policy verification process because i entered something wrong.
-- As a Peer (other User) i want to be able to verify Users's **identity** and **emplyment-claims**.
-- As a RiskAssesor i want to be able to approve the policy.
-- As a RiskAssesor i want to be able to reject the policy.
-- ? As a RiskAssesor i want to be able to skip the verification of the policy.
 
 ### Approved
 > "Once an application has been "approved", it can be accepted which does the following:
