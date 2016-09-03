@@ -19,14 +19,18 @@ In insurance, the insurance **policy** is a contract (generally a standard form 
 TODO
 
 ## RiskAssessor
-TODO
+- Can only buy immature tokens;
+- Can place bets on a policy;
+- Can get a reward - mature tokens.
 
 ## User
 - Can only risk assess if Admin granted 'risk assessor' role;
+- Can verify identity/employment (for free);
 - Limited in the amount (?what is the limit?) he can bet on a policy thus the amount of tokens he can gain.
 
 ## Admin(s)
 - Can grant 'risk assessor' role to any User;
 - Can risk assess any policy he wants;
+- Can verify identity/employment (for free);
 - Can bet any amount of immature tokens.
 - Can move policy from 'P2P Verified' to 'Ready for Risk Assessment' state. [See Risk Assessment diagram here](https://github.com/dynamisdao/dynamisapp/wiki/Risk-Assessment-(Policy-Review)).
