@@ -18,15 +18,15 @@ In insurance, the insurance **policy** is a contract (generally a standard form 
 ## PolicyHolder
 TODO
 
+## User
+- Can become RiskAssessor if Admin grant 'risk assessor' role;
+- Can verify identity/employment (for free);
+- Limited in the amount (?what is the limit?) he can bet on a policy thus the amount of tokens he can gain.
+
 ## RiskAssessor
 - Can only buy immature tokens;
 - Can place bets on a policy;
 - Can get a reward - mature tokens.
-
-## User
-- Can only risk assess if Admin granted 'risk assessor' role;
-- Can verify identity/employment (for free);
-- Limited in the amount (?what is the limit?) he can bet on a policy thus the amount of tokens he can gain.
 
 ## Admin(s)
 - Can grant 'risk assessor' role to any User;
