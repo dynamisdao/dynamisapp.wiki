@@ -2,7 +2,7 @@
 
 When Policy is in **Under Review** state:
 
-[![risk_assessment2.png](https://s21.postimg.org/58c4qeazb/risk_assessment2.png)](https://postimg.org/image/szbi8ib6b/)
+[![risk_assessment2.png](https://s10.postimg.org/lvvgr34ex/risk_assessment2.png)](https://postimg.org/image/dqdesxg5x/)
 
 ### P2P Unverified
 
