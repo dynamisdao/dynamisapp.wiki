@@ -1,5 +1,3 @@
-*WARNING: This is for discussion. That is my vision of the flow. Current process flow is different...*
-
 Internally the **Policy** and the **Policy Application** is one single entity.
 
 [![scheme_with_smart_deposits.png](https://s21.postimg.org/ipv3fg97b/scheme_with_smart_deposits.png)](https://postimg.org/image/hnkwwwqdv/)
