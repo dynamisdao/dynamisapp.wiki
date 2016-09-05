@@ -2,13 +2,17 @@
 
 Internally the **Policy** and the **Policy Application** is one single entity.
 
-[![policy_states.png](https://s10.postimg.org/ifyfja2ex/policy_states.png)](https://postimg.org/image/hdo90qjlh/)
+[![scheme_with_smart_deposit.png](https://s9.postimg.org/e3wdge8r3/scheme_with_smart_deposit.png)](https://postimg.org/image/f66jyxrkb/)
 
 ### Initial
 
 - As a User i want to be able to edit the policy details.
 - As a User i want to be able to delete the policy. 
 - As a User i want to be able to submit the policy.
+
+### Submitted 
+- As a User want to be able to send SmartDeposit.
+- As a User want to be able to cancel the policy application.
 
 ### Under Review (Risk Assessment)
 
