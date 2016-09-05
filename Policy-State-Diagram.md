@@ -2,7 +2,7 @@
 
 Internally the **Policy** and the **Policy Application** is one single entity.
 
-[![scheme_with_smart_deposit.png](https://s9.postimg.org/e3wdge8r3/scheme_with_smart_deposit.png)](https://postimg.org/image/f66jyxrkb/)
+[![scheme_with_smart_deposits.png](https://s21.postimg.org/ipv3fg97b/scheme_with_smart_deposits.png)](https://postimg.org/image/hnkwwwqdv/)
 
 ### Initial
 
@@ -28,6 +28,10 @@ Shows the user how to pay their first premium".
 
 - As a User i want to be able to read the details why my policy was closed.
 - As a User i want to be able go back and edit some policy details.  
+
+### Select Premium and accept Terms & Conditions
+- As a User i want to accept or reject Terms & Conditions.
+- As a User i want to accept the calculated Premium value.
 
 ### Waiting for Premium Payment
 
