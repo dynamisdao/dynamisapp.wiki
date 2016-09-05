@@ -2,7 +2,7 @@
 
 When Policy is in **Under Review** state:
 
-[![risk_assessment.png](https://s12.postimg.org/5dh3c1ewd/risk_assessment.png)](https://postimg.org/image/b1ne2xj8p/)
+[![risk_assessment2.png](https://s21.postimg.org/58c4qeazb/risk_assessment2.png)](https://postimg.org/image/szbi8ib6b/)
 
 ### P2P Unverified
 
@@ -26,7 +26,7 @@ When Policy is in **Under Review** state:
 - As a RiskAssesor i want to be able to make 2 bets.
 - As a User i want to cancel the verification process (if it takes too long or i entered wrong information).
 
-### Bets are made
+### All bets are made
 
 The state transitions automatically to **Approved** or **Rejected** based on what is the calculated values (risk or estimated premium) are.
 
