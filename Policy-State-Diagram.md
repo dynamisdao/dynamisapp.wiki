@@ -1,6 +1,6 @@
 Internally the **Policy** and the **Policy Application** is one single entity.
 
-[![scheme_with_smart_deposits.png](https://s21.postimg.org/ipv3fg97b/scheme_with_smart_deposits.png)](https://postimg.org/image/hnkwwwqdv/)
+[![policy_states3.png](https://s22.postimg.org/8siubc9yp/policy_states3.png)](https://postimg.org/image/58wwlj78t/)
 
 ### Initial
 
@@ -28,6 +28,7 @@ Shows the user how to pay their first premium".
 - As a User i want to be able go back and edit some policy details.  
 
 ### Select Premium and accept Terms & Conditions
+
 - As a User i want to accept or reject Terms & Conditions.
 - As a User i want to accept the calculated Premium value.
 
