@@ -30,8 +30,9 @@ After User has submitted Policy Application he should send us **Smart Deposit** 
 - I will need more than 4 months of coverage **Free**
 
 # When SmartDeposit is returned?
-1) If policy is rejected or cancelled
-2) If user is wrong about when he will open and close a claim THEN those smart deposits are lost. If user is right then he gets SmartDeposit back.
+
+1. If policy is rejected or cancelled
+2. If user is wrong about when he will open and close a claim THEN those smart deposits are lost. If user is right then he gets SmartDeposit back.
 
 # When SmartDeposit is not returned?
-1) If user is wrong about when he will open and close a claim THEN those smart deposits are lost.
+1. If user is wrong about when he will open and close a claim THEN those smart deposits are lost.
