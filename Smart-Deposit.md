@@ -3,6 +3,8 @@ Insurance companies sell guarantees. They guarantee financial protection against
 
 > SmartDeposit Concept: "Purchasing lower premium with penalties for incorrect predictions".
 
+If users are wrong about when they will open and close a claim THEN those smart deposits are lost. If they are right then they get that money back.
+
 # When the SmartDeposit should be sent?
 
 After User has submitted Policy Application he should send us **Smart Deposit** in order to go to RiskAssessment step. See [https://github.com/dynamisdao/dynamisapp/wiki/Policy-State-Diagram](https://github.com/dynamisdao/dynamisapp/wiki/Policy-State-Diagram)
