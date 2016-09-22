@@ -2,9 +2,11 @@
 There are two types of tokens: **immature** and **mature**.
 
 ### Immature
+TODO
 Immature tokens is used by RiskAssessors to bet.
 
 ### Mature
+TODO
 Mature token have a redemption rate of 0.125 Eth.
 
 # How to get tokens?
@@ -18,7 +20,7 @@ For every immature token purchased (by Admin/Non-Admin accounts) 0.1 Eth purchas
 4. Admin is allowed to use maximum 4 tokens on ClaimStart and 4 tokens on ClaimLength.
 
 
-
+TODO...
 4. 
 
 
