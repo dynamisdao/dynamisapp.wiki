@@ -20,3 +20,49 @@ In sales of goods, there are two branches of law which define trade - one is con
 * Arbitrator - the arbitrator considers evidence and makes a decision. 
 * Court - makes a decision following a legal process. 
  
+
+# Buyer
+
+* Selects goods for sale
+* Buys goods
+* Receives goods
+* Makes claims if unhappy
+
+# Seller
+
+* Lists products for sale
+* Accepts payment 
+* Sends goods
+* Settles claims (goodwill)
+* Observes dispute decisions
+
+Delivery Service
+
+* Collects goods
+* Transports goods
+* Delivers goods
+
+Insurer
+
+* Assesses risk of transaction
+* Makes payment based on dispute decisions or goodwill
+
+Mediator
+
+* Accepts claim evidence
+* Communicates to relevant parties
+
+Arbitrator
+
+* Collects all evidence in a claim
+* Follows an accepted process (standards)
+* Makes a decision
+* Communicates the decision to all parties
+
+# Court
+
+* Hears evidence
+* Follows a judicial process
+* Makes a decision
+* Publishes the decision
+* Enforces judgment
