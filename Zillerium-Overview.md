@@ -36,23 +36,23 @@ In sales of goods, there are two branches of law which define trade - one is con
 * Settles claims (goodwill)
 * Observes dispute decisions
 
-Delivery Service
+# Delivery Service
 
 * Collects goods
 * Transports goods
 * Delivers goods
 
-Insurer
+# Insurer
 
 * Assesses risk of transaction
 * Makes payment based on dispute decisions or goodwill
 
-Mediator
+# Mediator
 
 * Accepts claim evidence
 * Communicates to relevant parties
 
-Arbitrator
+# Arbitrator
 
 * Collects all evidence in a claim
 * Follows an accepted process (standards)
