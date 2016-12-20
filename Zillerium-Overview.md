@@ -1,4 +1,4 @@
-In sales of goods, there are two branches of law which define trade - one is contract law, and one is tort. Contract law is covered by a legal concept called privity of contract which means two parties have a wide latitude about the terms of a contract (eg what is done for what reward). Tort is imposed is the Court and is done to ensure parties are protected regardless of contract limitations. 
+In sales of goods, there are two branches of law which define trade - one is contract law, and one is tort. Contract law is covered by a legal concept called privity of contract which means two parties have a wide latitude about the terms of a contract (eg what is done for what reward). Tort is imposed by the Court and is done to ensure parties are protected regardless of contract limitations. 
 
 # Entities
 
